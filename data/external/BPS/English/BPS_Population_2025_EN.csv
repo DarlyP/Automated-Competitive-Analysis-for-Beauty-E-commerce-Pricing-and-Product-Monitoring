@@ -1,0 +1,46 @@
+Province,Population (Thousands),Annual Population Growth Rate,Population Percentage,Population Density per sq km,Population Sex Ratio
+Aceh,5626.0,1.37,1.98,99.0,100.9
+North Sumatra,15785.8,1.37,5.55,218.0,100.8
+West Sumatra,5914.3,1.41,2.08,140.0,101.5
+Riau,6811.2,1.34,2.39,76.0,104.3
+Jambi,3768.5,1.28,1.32,77.0,103.2
+South Sumatra,8928.5,1.12,3.14,103.0,103.6
+Bengkulu,2138.0,1.3,0.75,106.0,104.2
+Lampung,9522.9,1.18,3.35,284.0,104.1
+Bangka Belitung Islands,1550.8,1.34,0.55,93.0,105.2
+Riau Islands,2213.5,1.48,0.78,268.0,103.1
+Jakarta,10678.0,0.23,3.75,16155.0,100.8
+West Java,50759.0,1.06,17.85,1370.0,102.4
+Central Java,38233.9,0.97,13.44,1113.0,100.9
+Yogyakarta,3781.5,0.64,1.33,1193.0,97.8
+East Java,42089.3,0.73,14.8,876.0,99.4
+Banten,12537.4,1.1,4.41,1341.0,103.3
+Bali,4461.3,0.69,1.57,798.0,100.4
+West Nusa Tenggara,5731.1,1.58,2.01,291.0,100.9
+East Nusa Tenggara,5742.6,1.6,2.02,124.0,100.0
+West Kalimantan,5766.0,1.33,2.03,39.0,105.3
+Central Kalimantan,2845.0,1.35,1.0,19.0,106.5
+South Kalimantan,4323.3,1.26,1.52,116.0,102.2
+East Kalimantan,4267.6,2.67,1.5,34.0,106.8
+North Kalimantan,749.4,1.39,0.26,11.0,110.4
+North Sulawesi,2721.4,0.79,0.96,188.0,104.1
+Central Sulawesi,3156.1,1.18,1.11,51.0,105.1
+South Sulawesi,9563.1,1.11,3.36,211.0,98.8
+Southeast Sulawesi,2836.7,1.65,1.0,78.0,102.6
+Gorontalo,1242.2,1.24,0.44,103.0,101.6
+West Sulawesi,1525.3,1.53,0.54,92.0,102.7
+Maluku,1970.6,1.35,0.69,43.0,102.2
+North Maluku,1373.8,1.45,0.48,42.0,105.1
+West Papua,587.6,1.68,0.21,10.0,110.5
+Southwest Papua,636.4,1.57,0.22,16.0,108.5
+Papua,1073.6,1.34,0.38,13.0,109.4
+South Papua,549.7,1.44,0.19,5.0,107.7
+Central Papua,1492.3,1.49,0.52,24.0,113.5
+Highland Papua,1484.9,1.39,0.52,29.0,114.0
+Indonesia,284438.8,1.09,100.0,150.0,101.9
+,,,,,
+Description,,,,,
+1Hasil Proyeksi Penduduk Indonesia 2020-2050 Hasil Sensus Penduduk 2020 (Pertengahan tahun/Juni)/ Indonesia Population Projection 2020-2050 Result of Population Census 2020 (mid year/June) ,,,,,
+2Laju pertumbuhan penduduk dihitung berdasarkan penduduk tahun 2020 (September) dibandingkan dengan penduduk tahun 2025(Juni)/ The growth rate refers to the change of the population in 2020 (September) to the population in 2025 (June)  ,,,,,
+"3Luas provinsi berdasarkan Keputusan Menteri Dalam Negeri Nomor 100.1.1-6117 Tahun 2022 tanggal 9 November 2022/ Province area Based on Ministerial Decree of Home Affairs Number 100.1.1-6117,9 November 2022 ",,,,,
+4 Laju pertumbuhan penduduk dihitung dengan menggunakan data dasar jumlah penduduk tahun 2020 yang merupakan penjumlahan dari kabupaten/kota pembentuk/ The Growth Rate calculated refers to total population 2020 is the sum of the forming regency/municipality ,,,,,

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty E-commerce Intelligence Dashboard</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Scripts -->
+    <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+    </div>
+
+    <div class="dashboard-container">
+        <header class="header glass-panel">
+            <div class="header-content">
+                <h1>Beauty E-commerce <span>Competitive Intelligence</span></h1>
+                <p>Data-driven insights for pricing, promotional strategy, and market trends in Indonesia.</p>
+            </div>
+            <div class="header-meta">
+                <span class="badge">Live Dashboard</span>
+                <span class="badge badge-secondary">Plotly.js + D3</span>
+            </div>
+        </header>
+
+        <!-- Section 1: Pricing Strategy -->
+        <section class="analysis-section" id="section-pricing">
+            <div class="section-header">
+                <h2>1. Pricing & Promotional Strategy</h2>
+                <div class="storytelling-panel glass-panel accent-purple">
+                    <h3>💡 Key Insight & Recommendation</h3>
+                    <p>The market average discount depth is <strong>24.3%</strong>. Brands like Nutrimore and Ootd are driving aggressive customer acquisition with >80% discounts. <strong>Recommendation:</strong> Do not compete on price alone against Hi-Lo discounters. If your brand equity allows, adopt an Every Day Low Price (EDLP) with burst promotions capped at 25-30% to maintain premium perception.</p>
+                </div>
+            </div>
+            <div class="charts-grid layout-1-2">
+                <div class="chart-card glass-panel">
+                    <div id="chart-discount-depth" class="plotly-chart" style="height: 400px;"></div>
+                </div>
+                <div class="chart-card glass-panel">
+                    <div id="chart-promo-mechanic" class="plotly-chart" style="height: 400px;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Channel Parity -->
+        <section class="analysis-section" id="section-parity">
+            <div class="section-header">
+                <h2>2. Cross-Platform Channel Parity</h2>
+                <div class="storytelling-panel glass-panel accent-blue">
+                    <h3>💡 Key Insight & Recommendation</h3>
+                    <p><strong>Guardian</strong> wins the cheapest price position 64% of the time against DanDan. Furthermore, several key SKUs show severe channel conflict with a Price CV > 20%. <strong>Recommendation:</strong> Enforce strict Minimum Advertised Price (MAP) policies to prevent a "race to the bottom" across retail partners. Invest marketing budgets into Guardian for price-sensitive traffic.</p>
+                </div>
+            </div>
+            <div class="charts-grid layout-1-2">
+                <div class="chart-card glass-panel">
+                    <div id="chart-platform-wins" class="plotly-chart" style="height: 400px;"></div>
+                </div>
+                <div class="chart-card glass-panel">
+                    <div id="chart-price-dispersion" class="plotly-chart" style="height: 400px;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Category Saturation -->
+        <section class="analysis-section" id="section-saturation">
+            <div class="section-header">
+                <h2>3. Category & Keyword Saturation</h2>
+                <div class="storytelling-panel glass-panel accent-purple">
+                    <h3>💡 Key Insight & Recommendation</h3>
+                    <p>Certain categories like <strong>Acne</strong> and <strong>Shampoo</strong> are highly saturated, with over 130 competing brands battling for market share. <strong>Recommendation:</strong> Avoid launching basic products in these saturated 'Red Oceans' unless you have a massive marketing budget. Instead, look for niche categories with fewer competing brands (less than 40) where you can easily establish dominance.</p>
+                </div>
+            </div>
+            <div class="charts-grid single-chart">
+                <div class="chart-card glass-panel">
+                    <div id="chart-category-saturation" class="plotly-chart" style="height: 450px;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Brand Health -->
+        <section class="analysis-section" id="section-health">
+            <div class="section-header">
+                <h2>4. Brand Health & Pricing Power</h2>
+                <div class="storytelling-panel glass-panel accent-green">
+                    <h3>💡 Key Insight & Recommendation</h3>
+                    <p><strong>COSRX, Skintific, and Emina</strong> dominate the market in review volume, but Skintific commands a higher price premium (IDR 51K avg) while maintaining a stellar 4.74 rating. Regression shows a <strong>2.4% price premium per 1-point rating increase</strong>. <strong>Recommendation:</strong> Invest heavily in post-purchase review generation. High review volumes directly translate to pricing elasticity.</p>
+                </div>
+            </div>
+            <div class="charts-grid single-chart">
+                <div class="chart-card glass-panel">
+                    <div id="chart-brand-health" class="plotly-chart" style="height: 500px;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Trend Forecasting -->
+        <section class="analysis-section" id="section-trends">
+            <div class="section-header">
+                <h2>5. Trend Forecasting vs. Supply Saturation</h2>
+                <div class="storytelling-panel glass-panel accent-orange">
+                    <h3>💡 Key Insight & Recommendation</h3>
+                    <p>The Demand-Supply Gap matrix reveals which search trends are currently <strong>Underserved</strong> (high search interest, few competing SKUs). <strong>Recommendation:</strong> Accelerate NPD (New Product Development) for keywords in the upper-left quadrant. Avoid developing new SKUs for "Oversaturated" keywords unless you have a disruptive differentiator.</p>
+                </div>
+            </div>
+            <div class="charts-grid layout-2-1">
+                <div class="chart-card glass-panel">
+                    <div id="chart-demand-gap" class="plotly-chart" style="height: 450px;"></div>
+                </div>
+                <div class="chart-card glass-panel">
+                    <div id="chart-trend-momentum" class="plotly-chart" style="height: 450px;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Macro & Digital Infrastructure -->
+        <section class="analysis-section" id="section-macro">
+            <div class="section-header">
+                <h2>6. Digital Payment Infrastructure Readiness</h2>
+                <div class="storytelling-panel glass-panel accent-cyan">
+                    <h3>💡 Key Insight & Recommendation</h3>
+                    <p>QRIS adoption is exploding at a <strong>206% CAGR</strong>, yet it has only penetrated 16% of the Indonesian internet population. <strong>Recommendation:</strong> The e-commerce runway is massive. Partner with e-wallets for QRIS-specific checkout promotions to acquire newly-digitized consumers from tier-2 and tier-3 cities.</p>
+                </div>
+            </div>
+            <div class="charts-grid single-chart">
+                <div class="chart-card glass-panel">
+                    <div id="chart-payments-growth" class="plotly-chart" style="height: 450px;"></div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="footer">
+            <p>Built with <strong>Plotly.js</strong>. Analysis powered by automated web ingestion.</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

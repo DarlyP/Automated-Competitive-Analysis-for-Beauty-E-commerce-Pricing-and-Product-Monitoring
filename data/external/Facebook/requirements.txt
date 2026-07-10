@@ -1,0 +1,9 @@
+playwright
+pandas
+openpyxl
+PyYAML
+rich
+beautifulsoup4
+lxml
+tenacity
+requests

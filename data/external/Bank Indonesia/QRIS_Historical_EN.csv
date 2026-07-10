@@ -1,0 +1,8 @@
+Year,Transaction_Volume_Million,Transaction_Value_Trillion_IDR,Number_of_Users_Million,Number_of_Merchants_Million,Description
+2019,14.6,1.4,1.5,1.7,Initial implementation of national QRIS
+2020,131.7,11.3,5.8,5.8,Pandemic period forced QRIS adoption
+2021,373.1,27.7,14.8,14.7,Massive growth of MSME merchants
+2022,1000.0,98.5,28.7,22.0,Expansion of Cross-Border QRIS and retail adoption
+2023,2140.0,229.96,45.78,30.41,Exponential growth in value and volume
+2024,6240.0,659.93,50.50,32.71,Mid-year data / year-end projection
+2025,9500.0,1150.00,62.00,38.50,Continued expansion into rural areas and deeper cross-border integration (projection)

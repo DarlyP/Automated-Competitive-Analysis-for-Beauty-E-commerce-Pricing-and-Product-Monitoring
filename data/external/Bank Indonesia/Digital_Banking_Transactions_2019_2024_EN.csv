@@ -1,0 +1,10 @@
+Year,Digital_Banking_Transaction_Volume_Billion,Digital_Banking_Transaction_Value_Trillion_IDR,Estimated_Average_Value_Per_Transaction_Million_IDR,Description
+2017,1.1,12500,11.36,Early stage of digital banking apps
+2018,1.8,16000,8.88,Banks start pushing proprietary digital apps
+2019,2.8,20252,7.23,Mobile banking adoption begins to equalize
+2020,4.1,27036,6.59,During PSBB public switches to mobile banking
+2021,7.3,39841,5.46,Digital banking acceleration
+2022,9.6,52545,5.47,Integration of digital banking with e-commerce
+2023,16.5,58478,3.54,Drastic increase in micro-transaction volume through banks
+2024,19.3,63412,3.28,Year-end projection 2024
+2025,23.5,69500,2.95,Further adoption of BaaS (Banking-as-a-Service) and open API (projection)

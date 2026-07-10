@@ -1,0 +1,23 @@
+browser:
+  headless: true
+  use_persistent_profile: true
+  viewport_width: 1280
+  viewport_height: 900
+
+collection:
+  scroll_pause_seconds_min: 2
+  scroll_pause_seconds_max: 4
+  no_new_results_stop_cycles: 5
+  maximum_scroll_cycles: 50
+  maximum_records_per_query: 500
+  delay_between_queries_seconds: 5
+
+stores:
+  - name: general_market
+    display_name: Kompetitor Umum (General Market)
+
+output:
+  directory: output
+  facebook_filename: facebook_ads_batch2.csv
+  tiktok_filename: tiktok_ads_batch2.csv
+  combined_filename: combined_ads_batch2.csv
