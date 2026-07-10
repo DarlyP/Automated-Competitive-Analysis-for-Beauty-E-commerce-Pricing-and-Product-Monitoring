@@ -1,6 +1,7 @@
 <div align="center">
 
 # 🏪 Automated Competitive Analysis for Beauty E-commerce
+![Hero Banner](assets/hero_banner.png)
 
 ### Pricing & Product Monitoring Intelligence — Indonesia Market
 
